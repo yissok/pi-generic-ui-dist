@@ -1,27 +1,27 @@
 {
   "version": 4,
-  "assets": "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1",
+  "assets": "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1",
   "app": "pi-generic-ui",
-  "global": "__sveltekit_ravoij",
-  "start": "_app/immutable/entry/start.CyINTw4Z.js",
-  "appEntry": "_app/immutable/entry/app.BQRzCnEq.js",
+  "global": "__sveltekit_ipiwhj",
+  "start": "_app/immutable/entry/start.CgcpwCor.js",
+  "appEntry": "_app/immutable/entry/app.B_EtGGnN.js",
   "styles": [
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/assets/0.B_PICIHt.css"
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/assets/0.B_PICIHt.css"
   ],
   "scripts": [
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/vendor/browser-console.js"
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/vendor/browser-console.js"
   ],
   "preloads": [
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/entry/start.CyINTw4Z.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/chunks/DZU16ZIH.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/chunks/BkKwOJnx.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/entry/app.BQRzCnEq.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/chunks/BHoU4f3r.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/chunks/BAyjuqlz.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/chunks/Cs01iHvd.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/chunks/BSn1LPr_.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/nodes/0.Bd6fM_nY.js",
-    "https://yissok.github.io/pi-generic-ui-dist/releases/e6b967628b4b4d94df0494f6faf118a5b9fbb1c1-52939116577-1/_app/immutable/chunks/B4r3-nJ6.js"
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/entry/start.CgcpwCor.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/chunks/DZU16ZIH.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/chunks/8rRftpBg.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/entry/app.B_EtGGnN.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/chunks/BHoU4f3r.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/chunks/BAyjuqlz.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/chunks/Cs01iHvd.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/chunks/BSn1LPr_.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/nodes/0.Bd6fM_nY.js",
+    "https://yissok.github.io/pi-generic-ui-dist/releases/ae0962e52ef4dca311192c3acb2e3362d7d218aa-52940192756-1/_app/immutable/chunks/B4r3-nJ6.js"
   ],
   "social": {
     "title": "Pi Generic Ui",
